@@ -1,0 +1,13 @@
+# MkDocs core
+mkdocs>=1.5.3
+
+# Material theme
+mkdocs-material>=9.5.0
+
+# Extensions
+pymdown-extensions>=10.5
+
+# Optional plugins for optimization
+mkdocs-minify-plugin>=0.8.0
+
+# Search plugin enhancement (included in mkdocs by default)

@@ -1,0 +1,121 @@
+site_name: フランチャイズビジネス完全学習ガイド
+site_description: これからFC事業を始める人のための実践的学習教材
+site_author: フランチャイズビジネス研究会
+site_url: https://example.com/fc-guide
+
+theme:
+  name: material
+  language: ja
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: ダークモードに切り替え
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: ライトモードに切り替え
+  font:
+    text: Noto Sans JP
+    code: Noto Sans Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.tabs.link
+    - content.code.copy
+    - content.code.annotate
+
+plugins:
+  - search:
+      lang: ja
+  - tags
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+nav:
+  - ホーム: index.md
+
+  - 第1部 基礎理論編:
+    - 第1章 フランチャイズビジネスの基本原理: chapter1/index.md
+    - 第2章 産業別事例研究: chapter2/index.md
+
+  - 第2部 経営実践編:
+    - 第3章 KPI管理と経営分析: chapter3/index.md
+    - 第4章 財務管理と資金調達: chapter4/index.md
+    - 第5章 サプライチェーン最適化: chapter5/index.md
+
+  - 第3部 戦略立案編:
+    - 第6章 フランチャイザー戦略: chapter6/index.md
+    - 第7章 フランチャイジー戦略: chapter7/index.md
+
+  - 第4部 リスク管理編:
+    - 第8章 法務とコンプライアンス: chapter8/index.md
+    - 第9章 トラブル対応実務: chapter9/index.md
+
+  - 第5部 国際展開編:
+    - 第10章 国際フランチャイズの展開と実務: chapter10/index.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/example
+  analytics:
+    provider: google
+    property: G-XXXXXXXXXX
+  consent:
+    title: Cookieの利用について
+    description: >-
+      当サイトでは、より良いサービス提供のためCookieを使用しています。
+      詳細については、プライバシーポリシーをご確認ください。
+
+copyright: Copyright &copy; 2025 フランチャイズビジネス研究会
